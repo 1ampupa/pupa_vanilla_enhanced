@@ -1,0 +1,13 @@
+{
+    "values": [
+        "minecraft:short_grass",
+        "minecraft:short_dry_grass",
+        "minecraft:fern",
+        "minecraft:bush",
+        "minecraft:leaf_litter",
+        "minecraft:wildflowers",
+        "minecraft:pink_petals",
+        "#minecraft:small_flowers",
+        "minecraft:dead_bush"
+    ]
+}
