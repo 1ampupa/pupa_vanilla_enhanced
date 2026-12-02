@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:blasting",
+  "category": "blocks",
+  "ingredient": "minecraft:stone",
+  "result": "minecraft:smooth_stone",
+  "experience": 0.35,
+  "cookingtime": 100
+}
