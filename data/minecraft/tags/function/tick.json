@@ -5,6 +5,7 @@
         "pve:afk_detection/deactivation",
         "pve:death_pos",
         "pve:morning",
+        "pve:mower/mower",
         "pve:recall",
         "pve:recall/setpoint/overworld_item_setter",
         "pve:recall/setpoint/the_nether_item_setter",

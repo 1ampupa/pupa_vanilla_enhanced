@@ -19,6 +19,7 @@
         "minecraft:red_mushroom",
         "minecraft:brown_mushroom",
         "minecraft:crimson_fungus",
-        "minecraft:warped_fungus"
+        "minecraft:warped_fungus",
+        "#minecraft:leaves"
     ]
 }
